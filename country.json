@@ -1,0 +1,420 @@
+{
+  "name": "Samoa",
+  "slug": "samoa",
+  "iso2": "WS",
+  "accent": "#CE1126",
+  "capital": "Apia",
+  "officialName": "Independent State of Samoa",
+  "tagline": "Apia desks for Prime Minister Laʻauli's Cabinet",
+  "population": "About 220,000",
+  "departmentsOnline": 6,
+  "languages": [
+    "Samoan",
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Names Prime Minister Laʻauli Leuatea Schmidt, in office since 16 September 2025",
+    "Uses the Apia ministries for health, education, finance and works",
+    "Routes by district and village, from Tuamasaga and Aʻana to Atua and Savaiʻi"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "agriculture",
+    "women-community",
+    "works"
+  ],
+  "nationalFocus": "Village and district counters under Prime Minister Laʻauli's Cabinet in Apia.",
+  "geo": {
+    "levels": [
+      "District",
+      "Village",
+      "Sub-village"
+    ],
+    "regions": [
+      {
+        "name": "Tuamasaga",
+        "districts": [
+          {
+            "name": "Apia",
+            "areas": [
+              "Apia",
+              "Mulinuʻu"
+            ]
+          },
+          {
+            "name": "Faleata",
+            "areas": [
+              "Lepea",
+              "Vaimoso"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aʻana",
+        "districts": [
+          {
+            "name": "Leulumoega",
+            "areas": [
+              "Leulumoega",
+              "Nofoaliʻi"
+            ]
+          },
+          {
+            "name": "Fasitoʻouta",
+            "areas": [
+              "Fasitoʻouta",
+              "Satapuala"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Atua",
+        "districts": [
+          {
+            "name": "Lufilufi",
+            "areas": [
+              "Lufilufi",
+              "Falefa"
+            ]
+          },
+          {
+            "name": "Lotofaga",
+            "areas": [
+              "Lotofaga",
+              "Matatufu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Savaiʻi",
+        "districts": [
+          {
+            "name": "Safotu",
+            "areas": [
+              "Safotu",
+              "Samauga"
+            ]
+          },
+          {
+            "name": "Salelologa",
+            "areas": [
+              "Salelologa",
+              "Fogatuli"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The O le Ao o le Malo is head of state. The Prime Minister leads the Cabinet and must hold the confidence of the Legislative Assembly.",
+  "executive": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi II is O le Ao o le Malo. Laʻauli Leuatea Schmidt has been Prime Minister since 16 September 2025 and leads FAST. Checked 2 December 2026.",
+  "repoDescription": "Samoa citizen desk for Prime Minister Laʻauli Leuatea Schmidt's Cabinet in Apia, including the Ministry of Health, the Ministry of Education and Culture, and the Ministry of Finance.",
+  "sources": [
+    "https://www.samoagovt.ws/",
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_Samoa"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The Ministry of Health runs the national hospital at Motoʻotua and the district health centres.",
+      "services": [
+        {
+          "name": "Health-centre card",
+          "description": "Open a card at the district health centre."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the centre for a referral into the national hospital."
+        },
+        {
+          "name": "Immunisation entry",
+          "description": "Ask the centre to record a missing immunisation."
+        }
+      ],
+      "commonIssues": [
+        "Card still held in another district",
+        "Referral has no centre stamp",
+        "Dose given in another district is missing"
+      ],
+      "documentTips": [
+        "Bring a birth record or a passport.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a district health card",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "Apia and Safotu are different centres."
+            },
+            {
+              "title": "Keep the stamped slip",
+              "body": "Do not travel on an unsigned note."
+            },
+            {
+              "title": "Bring identity",
+              "body": "A verbal list is not written on without it."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Culture",
+      "icon": "GraduationCap",
+      "description": "The ministry for schools, culture and the examination records villages rely on. Residents file this with the office that holds the portfolio.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Ask the education office for a place in a government school."
+        },
+        {
+          "name": "School-record extract",
+          "description": "Request the school record an employer has asked to see."
+        },
+        {
+          "name": "Culture-programme registration",
+          "description": "Register a village group in a culture programme the ministry is running."
+        }
+      ],
+      "commonIssues": [
+        "School says the village is outside its zone",
+        "Record uses an old spelling",
+        "Registration missing the village letter"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's identity are required.",
+        "Ask the office to follow the birth certificate."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a government-school place",
+          "steps": [
+            {
+              "title": "Name the village",
+              "body": "Lepea and Lufilufi do not share one roll."
+            },
+            {
+              "title": "Match the birth certificate",
+              "body": "Two spellings cause the extract to be questioned."
+            },
+            {
+              "title": "Name the village",
+              "body": "A district name alone is not a group."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance handles the treasury and the revenue papers businesses in Apia are asked to show.",
+      "services": [
+        {
+          "name": "Tax-account question",
+          "description": "Ask about a tax account for a business."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a treasury receipt already paid."
+        },
+        {
+          "name": "Clearance request",
+          "description": "Request a clearance a government contract has asked for."
+        }
+      ],
+      "commonIssues": [
+        "Account still filed under an old village",
+        "Copy requested without the month",
+        "Clearance older than the contract window"
+      ],
+      "documentTips": [
+        "Quote any account number and the village.",
+        "Give the payer, the amount and the month."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a tax account",
+          "steps": [
+            {
+              "title": "Name the village",
+              "body": "A business name is not unique."
+            },
+            {
+              "title": "Give the month",
+              "body": "The treasury will not search a whole year on a first name."
+            },
+            {
+              "title": "Quote the account",
+              "body": "A shop name is not unique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Fisheries",
+      "icon": "Fish",
+      "description": "The ministry for farms, livestock and inshore fisheries across Upolu and Savaiʻi.",
+      "services": [
+        {
+          "name": "Farmer listing",
+          "description": "List a plantation with the agriculture office."
+        },
+        {
+          "name": "Fishing-licence question",
+          "description": "Ask what licence a small alia needs."
+        },
+        {
+          "name": "Livestock-movement paper",
+          "description": "Obtain the paper required to move animals between districts."
+        }
+      ],
+      "commonIssues": [
+        "Plantation described only as inland",
+        "Licence still in a retired owner's name",
+        "Paper refused without a veterinary note"
+      ],
+      "documentTips": [
+        "Name the village and the crop.",
+        "Name the boat and the village."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a plantation",
+          "steps": [
+            {
+              "title": "Name the village",
+              "body": "The office files by village."
+            },
+            {
+              "title": "Name the boat",
+              "body": "A reef name is not a licence."
+            },
+            {
+              "title": "Carry the note",
+              "body": "A checkpoint asks for the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "women-community",
+      "name": "Ministry of Women, Community and Social Development",
+      "icon": "Users",
+      "description": "The ministry for village women's committees, community development and social-development programmes.",
+      "services": [
+        {
+          "name": "Community-programme registration",
+          "description": "Register a household for a community programme in the village."
+        },
+        {
+          "name": "Committee update",
+          "description": "Update the names of a village women's committee the ministry has on file."
+        },
+        {
+          "name": "Assistance enquiry",
+          "description": "Ask about social-development assistance for a household."
+        }
+      ],
+      "commonIssues": [
+        "Programme full for the district",
+        "Update missing the meeting minute",
+        "Enquiry missing identity documents"
+      ],
+      "documentTips": [
+        "Name the village and list the household.",
+        "The minute must name the village."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register for a community programme",
+          "steps": [
+            {
+              "title": "Name the village",
+              "body": "A district name does not hold a seat."
+            },
+            {
+              "title": "File the minute",
+              "body": "The ministry will not guess the new chair."
+            },
+            {
+              "title": "List the household",
+              "body": "The office will not guess who lives in the house."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works",
+      "name": "Ministry of Works, Transport and Infrastructure",
+      "icon": "Bus",
+      "description": "The ministry for roads, transport and public infrastructure on Upolu and Savaiʻi.",
+      "services": [
+        {
+          "name": "Road-project status",
+          "description": "Ask which project covers a district road between two villages."
+        },
+        {
+          "name": "Driving-licence renewal",
+          "description": "Renew a driving licence through the transport side."
+        },
+        {
+          "name": "Water-connection status",
+          "description": "Check a water-connection request already filed."
+        }
+      ],
+      "commonIssues": [
+        "Local name does not match the project",
+        "Licence photo rejected",
+        "Request missing the village"
+      ],
+      "documentTips": [
+        "Give the two villages.",
+        "The office publishes the photo rules."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a district road project",
+          "steps": [
+            {
+              "title": "Give both villages",
+              "body": "A plantation nickname is not the project."
+            },
+            {
+              "title": "Name the district",
+              "body": "A Savaiʻi file is not an Apia file by accident."
+            },
+            {
+              "title": "Quote the number",
+              "body": "An island name will not find one connection."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
